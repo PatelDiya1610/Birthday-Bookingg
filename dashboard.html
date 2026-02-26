@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from carrent.aanwebsolutions.com/demo/dashboard.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 13 Aug 2025 10:02:14 GMT -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="imgs/favicon.png">
+    <title>Dashboard - MyCarRental</title>
+    <script src="js/tailwind.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-50">
+     <!-- Top Bar -->
+    <div class="bg-indigo-900 text-white py-2">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center text-sm">
+                <div class="md:flex block md:space-x-6">
+                    <span><a href="tel:+1555123456" class="hover:text-indigo-200">📞 24/7 Support: +1 (555) 123-4567</a></span>
+                    <span class="block"><a href="mailto:support@MyCarRental.com" class="hover:text-indigo-200">📧 support@MyCarRental.com</a></span>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                    <a href="contact.php" class="hover:text-indigo-200">Find a Location</a>
+                    <a href="contact.php" class="hover:text-indigo-200">Help Center</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Dropdown -->
+    <header class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.php">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full flex items-center justify-center">
+                            <span class="text-white text-2xl font-bold">M</span>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">MyCarRental</span>
+                            <span class="block text-xs text-gray-500">Premium Car Rentals</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex space-x-8">
+                  <!-- Home Dropdown -->
+                  <div class="relative group">
+                    <button class="text-gray-700 hover:text-indigo-600 font-medium transition flex items-center space-x-1">
+                      <span>Home</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 
+                                opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:z-[9] 
+                                transition-all duration-200">
+                      <div class="py-1">
+                        <a href="index.php" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 1</a>
+                        <a href="home2.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 2</a>
+                        <a href="home3.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 3</a>
+                        <a href="home4.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 4</a>
+                        <a href="home5.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 5</a>
+                        <a href="home6.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">One Page Site</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Regular Menu Items -->
+                  <a href="about.php" class="text-gray-700 hover:text-indigo-600 font-medium transition">About Us</a>
+                  <a href="categories.html" class="text-gray-700 hover:text-indigo-600 font-medium transition">Car Listing</a>
+                  
+                  <div class="relative group">
+                    <button class="text-gray-700 hover:text-indigo-600 font-medium transition flex items-center space-x-1">
+                      <span>Car Detail</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 
+                                opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:z-[9] 
+                                transition-all duration-200">
+                      <div class="py-1">
+                        <a href="car-details.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Car Detail 1</a>
+                        <a href="car-details-v2.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Car Detail 2</a>
+                        <a href="car-details-v3.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Car Detail 3</a>
+                        <a href="booking-cart.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Cart</a>
+                        <a href="checkout.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Checkout</a>
+                        <a href="Confirmation.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Confirmtion</a>
+                        <a href="booking-management.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Management</a>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="relative group">
+                    <button class="text-gray-700 hover:text-indigo-600 font-medium transition flex items-center space-x-1">
+                      <span>Pages</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 
+                                opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:z-[9] 
+                                transition-all duration-200">
+                      <div class="py-1">
+                        <a href="dashboard.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Dashboard</a>
+                        <a href="profile-settings.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Profile Settings</a>
+                        <a href="blog-list.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Blog List</a>
+                        <a href="blog-detail.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Blog Detail</a>
+                        <a href="blog-detail-sidebar.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Blog Detail With Sidebar</a>
+                        <a href="404.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">404 Page</a>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <a href="contact.php" class="text-gray-700 hover:text-indigo-600 font-medium transition">Contact</a>
+                </nav>
+
+                <!-- User Profile -->
+                <div class="flex items-center space-x-6">
+                    <!-- Notifications -->
+                    <div class="relative">
+                        <button class="text-gray-600 hover:text-indigo-600">
+                            <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">3</span>
+                            <span class="text-xl">🔔</span>
+                        </button>
+                    </div>
+
+                    <!-- Profile Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center space-x-3">
+                            <img src="imgs/profile1.jpg" 
+                                 alt="Profile" 
+                                 class="w-10 h-10 rounded-full object-cover">
+                            <span class="text-left hidden md:block">
+                                <span class="block text-sm font-medium text-gray-700">John Doe</span>
+                                <span class="block text-xs text-gray-500">Premium Member</span>
+                            </span>
+                        </button>
+
+                        <!-- Dropdown Menu -->
+                        <div class="absolute right-0 w-48 bg-white rounded-xl shadow-lg py-2 hidden group-hover:block">
+                            <a href="profile-settings.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50">Profile Settings</a>
+                            <a href="dashboard.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50">Dashboard</a>
+                            <a href="#billing" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50">Billing</a>
+                            <div class="border-t border-gray-100 my-2"></div>
+                            <a href="login.html" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50">Sign Out</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <main class="py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Welcome Section -->
+            <div class="mb-8">
+                <h1 class="text-2xl font-bold text-gray-900">Welcome back, John! 👋</h1>
+                <p class="text-gray-600">Here's what's happening with your rentals.</p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <!-- Active Rentals -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-lg font-medium text-gray-600">Active Rentals</div>
+                        <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center">
+                            <span class="text-xl">🚗</span>
+                        </div>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-900">2</div>
+                    <div class="text-sm text-gray-500 mt-2">+1 from last month</div>
+                </div>
+
+                <!-- Total Spent -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-lg font-medium text-gray-600">Total Spent</div>
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                            <span class="text-xl">💰</span>
+                        </div>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-900">$2,459</div>
+                    <div class="text-sm text-gray-500 mt-2">This month</div>
+                </div>
+
+                <!-- Loyalty Points -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-lg font-medium text-gray-600">Loyalty Points</div>
+                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                            <span class="text-xl">⭐</span>
+                        </div>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-900">1,250</div>
+                    <div class="text-sm text-gray-500 mt-2">Gold Status</div>
+                </div>
+
+                <!-- Next Booking -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-lg font-medium text-gray-600">Next Booking</div>
+                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                            <span class="text-xl">📅</span>
+                        </div>
+                    </div>
+                    <div class="text-3xl font-bold text-gray-900">Mar 25</div>
+                    <div class="text-sm text-gray-500 mt-2">In 5 days</div>
+                </div>
+            </div>
+
+            <!-- Current Rentals -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 mb-8">
+                <div class="p-6 border-b border-gray-100">
+                    <h2 class="text-xl font-bold text-gray-900">Current Rentals</h2>
+                </div>
+                <div class="divide-y divide-gray-100">
+                    <!-- Rental 1 -->
+                    <div class="p-6">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <img src="imgs/car1.jpg" 
+                                     alt="Mercedes S-Class" 
+                                     class="w-20 h-20 rounded-lg object-cover">
+                                <div>
+                                    <h3 class="text-lg font-bold text-gray-900">Mercedes S-Class</h3>
+                                    <div class="text-sm text-gray-500">Pickup: Mar 15, 2025</div>
+                                    <div class="text-sm text-gray-500">Return: Mar 22, 2025</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$899</div>
+                                <div class="text-sm text-gray-500">7 days</div>
+                                <button class="mt-2 text-indigo-600 hover:text-indigo-700 font-medium">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rental 2 -->
+                    <div class="p-6">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <img src="imgs/car2.jpg" 
+                                     alt="BMW 7 Series" 
+                                     class="w-20 h-20 rounded-lg object-cover">
+                                <div>
+                                    <h3 class="text-lg font-bold text-gray-900">BMW 7 Series</h3>
+                                    <div class="text-sm text-gray-500">Pickup: Mar 18, 2025</div>
+                                    <div class="text-sm text-gray-500">Return: Mar 25, 2025</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-gray-900">$799</div>
+                                <div class="text-sm text-gray-500">7 days</div>
+                                <button class="mt-2 text-indigo-600 hover:text-indigo-700 font-medium">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity & Upcoming Bookings -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Recent Activity -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100">
+                    <div class="p-6 border-b border-gray-100">
+                        <h2 class="text-xl font-bold text-gray-900">Recent Activity</h2>
+                    </div>
+                    <div class="divide-y divide-gray-100">
+                        <div class="p-4 flex items-center space-x-4">
+                            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                                <span class="text-green-600 text-lg">✓</span>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-gray-900">Booking Confirmed</div>
+                                <div class="text-sm text-gray-500">BMW 7 Series - Mar 18, 2025</div>
+                            </div>
+                            <div class="text-xs text-gray-500 ml-auto">2h ago</div>
+                        </div>
+                        <div class="p-4 flex items-center space-x-4">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                <span class="text-blue-600 text-lg">💳</span>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-gray-900">Payment Processed</div>
+                                <div class="text-sm text-gray-500">$799.00 - Booking #12345</div>
+                            </div>
+                            <div class="text-xs text-gray-500 ml-auto">5h ago</div>
+                        </div>
+                        <div class="p-4 flex items-center space-x-4">
+                            <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center">
+                                <span class="text-purple-600 text-lg">⭐</span>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-gray-900">Points Earned</div>
+                                <div class="text-sm text-gray-500">+150 Loyalty Points</div>
+                            </div>
+                            <div class="text-xs text-gray-500 ml-auto">1d ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upcoming Bookings -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100">
+                    <div class="p-6 border-b border-gray-100">
+                        <h2 class="text-xl font-bold text-gray-900">Upcoming Bookings</h2>
+                    </div>
+                    <div class="divide-y divide-gray-100">
+                        <div class="p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="text-sm font-medium text-gray-900">Porsche 911</div>
+                                <div class="text-sm text-gray-500">Mar 25 - Apr 1</div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="text-sm text-gray-500">Los Angeles</div>
+                                <div class="text-sm font-medium text-indigo-600">$1,299</div>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="text-sm font-medium text-gray-900">Range Rover Sport</div>
+                                <div class="text-sm text-gray-500">Apr 5 - Apr 12</div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="text-sm text-gray-500">Miami</div>
+                                <div class="text-sm font-medium text-indigo-600">$999</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full flex items-center justify-center">
+                            <span class="text-white text-xl font-bold">M</span>
+                        </div>
+                        <span class="text-xl font-bold">MyCarRental</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Experience luxury and comfort with our premium car rental service.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">Twitter</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">Instagram</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-4">
+                        <li><a href="index.php" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="categories.php" class="text-gray-400 hover:text-white transition">Decorations</a></li>
+                        <li><a href="contact.php" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+                        <li><a href="about.php" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Support</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>1234 Luxury Lane</li>
+                        <li>New York, NY 10001</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>support@MyCarRental.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-center text-gray-400">
+                    © 2025 MyCarRental. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+<!-- Mirrored from carrent.aanwebsolutions.com/demo/dashboard.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 13 Aug 2025 10:02:14 GMT -->
+</html>

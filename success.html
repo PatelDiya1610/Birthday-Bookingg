@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Success Popup</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Popup Background */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      visibility: hidden;
+    }
+
+    /* Popup Box */
+    .popup {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .popup .icon {
+      font-size: 50px;
+      color: green;
+    }
+
+    .popup h2 {
+      margin: 15px 0 10px;
+      font-size: 24px;
+      color: #333;
+    }
+
+    .popup p {
+      margin: 0 0 20px;
+      color: #555;
+    }
+
+    .popup button {
+      padding: 10px 20px;
+      background: #007bff;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .popup button:hover {
+      background: #0056b3;
+    }
+
+    .overlay.active {
+      visibility: visible;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Popup -->
+  <div class="overlay active" id="successPopup">
+    <div class="popup">
+      <div class="icon">✔</div>
+      <h2>Success!</h2>
+      <p>Details Saved Successfully.</p>
+      <button onclick="redirectToContact()">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function redirectToContact() {
+      window.location.href = "contact.php";
+    }
+
+    // Show popup immediately when page loads
+    window.onload = function() {
+      document.getElementById("successPopup").classList.add("active");
+    };
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Success Popup</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Popup Background */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      visibility: hidden;
+    }
+
+    /* Popup Box */
+    .popup {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .popup .icon {
+      font-size: 50px;
+      color: green;
+    }
+
+    .popup h2 {
+      margin: 15px 0 10px;
+      font-size: 24px;
+      color: #333;
+    }
+
+    .popup p {
+      margin: 0 0 20px;
+      color: #555;
+    }
+
+    .popup button {
+      padding: 10px 20px;
+      background: #007bff;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .popup button:hover {
+      background: #0056b3;
+    }
+
+    .overlay.active {
+      visibility: visible;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Popup -->
+  <div class="overlay active" id="successPopup">
+    <div class="popup">
+      <div class="icon">✔</div>
+      <h2>Success!</h2>
+      <p>Details Saved Successfully.</p>
+      <button onclick="redirectToContact()">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function redirectToContact() {
+      window.location.href = "contact.php";
+    }
+
+    // Show popup immediately when page loads
+    window.onload = function() {
+      document.getElementById("successPopup").classList.add("active");
+    };
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Success Popup</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Popup Background */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      visibility: hidden;
+    }
+
+    /* Popup Box */
+    .popup {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .popup .icon {
+      font-size: 50px;
+      color: green;
+    }
+
+    .popup h2 {
+      margin: 15px 0 10px;
+      font-size: 24px;
+      color: #333;
+    }
+
+    .popup p {
+      margin: 0 0 20px;
+      color: #555;
+    }
+
+    .popup button {
+      padding: 10px 20px;
+      background: #007bff;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .popup button:hover {
+      background: #0056b3;
+    }
+
+    .overlay.active {
+      visibility: visible;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Popup -->
+  <div class="overlay active" id="successPopup">
+    <div class="popup">
+      <div class="icon">✔</div>
+      <h2>Success!</h2>
+      <p>Booking Successfully.</p>
+      <button onclick="redirectToContact()">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function redirectToContact() {
+      window.location.href = "contact.php";
+    }
+
+    // Show popup immediately when page loads
+    window.onload = function() {
+      document.getElementById("successPopup").classList.add("active");
+    };
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from carrent.aanwebsolutions.com/demo/profile-settings.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 13 Aug 2025 10:02:14 GMT -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="imgs/favicon.png">
+    <title>Profile Settings - MyCarRental</title>
+    <script src="js/tailwind.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-indigo-900 text-white py-2">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center text-sm">
+                <div class="md:flex block md:space-x-6">
+                    <span><a href="tel:+1555123456" class="hover:text-indigo-200">📞 24/7 Support: +1 (555) 123-4567</a></span>
+                    <span class="block"><a href="mailto:support@MyCarRental.com" class="hover:text-indigo-200">📧 support@MyCarRental.com</a></span>
+                </div>
+                <div class="hidden md:flex space-x-4">
+                    <a href="contact.php" class="hover:text-indigo-200">Find a Location</a>
+                    <a href="contact.php" class="hover:text-indigo-200">Help Center</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header with Dropdown -->
+    <header class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full flex items-center justify-center">
+                            <span class="text-white text-2xl font-bold">M</span>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">MyCarRental</span>
+                            <span class="block text-xs text-gray-500">Premium Car Rentals</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex space-x-8">
+                  <!-- Home Dropdown -->
+                  <div class="relative group">
+                    <button class="text-gray-700 hover:text-indigo-600 font-medium transition flex items-center space-x-1">
+                      <span>Home</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 
+                                opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:z-[9] 
+                                transition-all duration-200">
+                      <div class="py-1">
+                        <a href="index.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 1</a>
+                        <a href="home2.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 2</a>
+                        <a href="home3.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 3</a>
+                        <a href="home4.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 4</a>
+                        <a href="home5.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Home Style 5</a>
+                        <a href="home6.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">One Page Site</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Regular Menu Items -->
+                  <a href="about.html" class="text-gray-700 hover:text-indigo-600 font-medium transition">About Us</a>
+                  <a href="categories.html" class="text-gray-700 hover:text-indigo-600 font-medium transition">Car Listing</a>
+                  
+                  <div class="relative group">
+                    <button class="text-gray-700 hover:text-indigo-600 font-medium transition flex items-center space-x-1">
+                      <span>Car Detail</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 
+                                opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:z-[9] 
+                                transition-all duration-200">
+                      <div class="py-1">
+                        <a href="car-details.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Car Detail 1</a>
+                        <a href="car-details-v2.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Car Detail 2</a>
+                        <a href="car-details-v3.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Car Detail 3</a>
+                        <a href="booking-cart.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Cart</a>
+                        <a href="checkout.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Checkout</a>
+                        <a href="Confirmation.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Confirmtion</a>
+                        <a href="booking-management.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Booking Management</a>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="relative group">
+                    <button class="text-gray-700 hover:text-indigo-600 font-medium transition flex items-center space-x-1">
+                      <span>Pages</span>
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    </button>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute left-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 
+                                opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:z-[9] 
+                                transition-all duration-200">
+                      <div class="py-1">
+                        <a href="dashboard.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Dashboard</a>
+                        <a href="profile-settings.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Profile Settings</a>
+                        <a href="blog-list.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Blog List</a>
+                        <a href="blog-detail.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Blog Detail</a>
+                        <a href="blog-detail-sidebar.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">Blog Detail With Sidebar</a>
+                        <a href="404.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50 hover:text-indigo-600">404 Page</a>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <a href="contact.php" class="text-gray-700 hover:text-indigo-600 font-medium transition">Contact</a>
+                </nav>
+
+                <!-- User Profile -->
+                <div class="flex items-center space-x-6">
+                    <!-- Notifications -->
+                    <div class="relative">
+                        <button class="text-gray-600 hover:text-indigo-600">
+                            <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">3</span>
+                            <span class="text-xl">🔔</span>
+                        </button>
+                    </div>
+
+                    <!-- Profile Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center space-x-3">
+                            <img src="../../images.pexels.com/photos/220453/pexels-photo-220453.jpg" 
+                                 alt="Profile" 
+                                 class="w-10 h-10 rounded-full object-cover">
+                            <span class="text-left hidden md:block">
+                                <span class="block text-sm font-medium text-gray-700">John Doe</span>
+                                <span class="block text-xs text-gray-500">Premium Member</span>
+                            </span>
+                        </button>
+
+                        <!-- Dropdown Menu -->
+                        <div class="absolute right-0 w-48 bg-white rounded-xl shadow-lg py-2 hidden group-hover:block">
+                            <a href="profile-settings.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50">Profile Settings</a>
+                            <a href="dashboard.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50">Dashboard</a>
+                            <a href="#billing" class="block px-4 py-2 text-sm text-gray-700 hover:bg-indigo-50">Billing</a>
+                            <div class="border-t border-gray-100 my-2"></div>
+                            <a href="login.html" class="block px-4 py-2 text-sm text-red-600 hover:bg-red-50">Sign Out</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Page Header -->
+            <div class="mb-8">
+                <h1 class="text-2xl font-bold text-gray-900">Profile Settings</h1>
+                <p class="text-gray-600">Manage your account settings and preferences</p>
+            </div>
+
+            <!-- Settings Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Navigation Sidebar -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-100 sticky top-8">
+                        <nav class="p-4 profile-tabs">
+                            <a href="#" data-tab="personal-info" onclick="switchProfileTab('personal-info')" class="profile-tab block px-4 py-2 rounded-lg text-indigo-600 bg-indigo-50 font-medium">
+                                Personal Information
+                            </a>
+                            <a href="#" data-tab="security" onclick="switchProfileTab('security')" class="profile-tab block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-50 mt-1">
+                                Security
+                            </a>
+                            <a href="#" data-tab="preferences" onclick="switchProfileTab('preferences')" class="profile-tab block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-50 mt-1">
+                                Preferences
+                            </a>
+                            <a href="#" data-tab="payment" onclick="switchProfileTab('payment')" class="profile-tab block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-50 mt-1">
+                                Payment Methods
+                            </a>
+                            <a href="#" data-tab="notifications" onclick="switchProfileTab('notifications')" class="profile-tab block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-50 mt-1">
+                                Notifications
+                            </a>
+                            <a href="#" data-tab="connected" onclick="switchProfileTab('connected')" class="profile-tab block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-50 mt-1">
+                                Connected Accounts
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+
+                <!-- Settings Content -->
+                <div class="lg:col-span-2">
+                    <!-- Personal Information -->
+                    <div id="personal-info" class="tab-content">
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-100 mb-8">
+                            <div class="p-6 border-b border-gray-100">
+                                <h2 class="text-xl font-bold text-gray-900">Personal Information</h2>
+                                <p class="text-gray-600 text-sm mt-1">Update your personal details and contact information</p>
+                            </div>
+                            <div class="p-6">
+                                <form>
+                                    <!-- Profile Picture -->
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Profile Picture</label>
+                                        <div class="flex items-center space-x-6">
+                                            <img src="../../images.pexels.com/photos/220453/pexels-photo-220453.jpg" 
+                                                 alt="Profile" 
+                                                 class="w-20 h-20 rounded-full object-cover">
+                                            <button type="button" class="bg-white border border-gray-300 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-50">
+                                                Change Photo
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Name Fields -->
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                        <div>
+                                            <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                            <input type="text" value="John" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                            <input type="text" value="Doe" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                        </div>
+                                    </div>
+
+                                    <!-- Contact Information -->
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                        <input type="email" value="john.doe@example.com" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                    </div>
+
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                        <input type="tel" value="+1 (555) 123-4567" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                    </div>
+
+                                    <!-- Address -->
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Address</label>
+                                        <textarea class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent" rows="3">123 Main Street, Apt 4B
+New York, NY 10001</textarea>
+                                    </div>
+
+                                    <!-- Save Button -->
+                                    <div class="flex justify-end">
+                                        <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-2 rounded-lg font-medium hover:from-indigo-700 hover:to-purple-700 transition">
+                                            Save Changes
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Security Settings -->
+                    <div id="security" class="tab-content hidden">
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-100 mb-8">
+                            <div class="p-6 border-b border-gray-100">
+                                <h2 class="text-xl font-bold text-gray-900">Security</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage your password and security preferences</p>
+                            </div>
+                            <div class="p-6">
+                                <form>
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Current Password</label>
+                                        <input type="password" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                    </div>
+
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">New Password</label>
+                                        <input type="password" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                    </div>
+
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Confirm New Password</label>
+                                        <input type="password" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                    </div>
+
+                                    <!-- Two-Factor Authentication -->
+                                    <div class="mb-6">
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <h3 class="text-lg font-medium text-gray-900">Two-Factor Authentication</h3>
+                                                <p class="text-gray-600 text-sm">Add an extra layer of security to your account</p>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Save Button -->
+                                    <div class="flex justify-end">
+                                        <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-2 rounded-lg font-medium hover:from-indigo-700 hover:to-purple-700 transition">
+                                            Update Security Settings
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div id="preferences" class="tab-content hidden">
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-100">
+                            <div class="p-6 border-b border-gray-100">
+                                <h2 class="text-xl font-bold text-gray-900">Preferences</h2>
+                                <p class="text-gray-600 text-sm mt-1">Customize your rental experience</p>
+                            </div>
+                            <div class="p-6">
+                                <form>
+                                    <!-- Language Preference -->
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Language</label>
+                                        <select class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            <option>English</option>
+                                            <option>Spanish</option>
+                                            <option>French</option>
+                                            <option>German</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Currency Preference -->
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Currency</label>
+                                        <select class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            <option>USD ($)</option>
+                                            <option>EUR (€)</option>
+                                            <option>GBP (£)</option>
+                                            <option>JPY (¥)</option>
+                                        </select>
+                                    </div>
+
+                                    <!-- Car Preferences -->
+                                    <div class="mb-6">
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Car Categories</label>
+                                        <div class="space-y-2">
+                                            <label class="flex items-center">
+                                                <input type="checkbox" checked class="form-checkbox text-indigo-600 rounded">
+                                                <span class="ml-2 text-gray-700">Luxury Sedans</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" checked class="form-checkbox text-indigo-600 rounded">
+                                                <span class="ml-2 text-gray-700">Sports Cars</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" class="form-checkbox text-indigo-600 rounded">
+                                                <span class="ml-2 text-gray-700">SUVs</span>
+                                            </label>
+                                            <label class="flex items-center">
+                                                <input type="checkbox" checked class="form-checkbox text-indigo-600 rounded">
+                                                <span class="ml-2 text-gray-700">Electric Vehicles</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Save Button -->
+                                    <div class="flex justify-end">
+                                        <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-2 rounded-lg font-medium hover:from-indigo-700 hover:to-purple-700 transition">
+                                            Save Preferences
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="payment" class="tab-content hidden">
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-100 mb-8">
+                            <div class="p-6 border-b border-gray-100">
+                                <h2 class="text-xl font-bold text-gray-900">Payment Methods</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage your payment methods and billing information</p>
+                            </div>
+                            <div class="p-6">
+                                <!-- Saved Cards -->
+                                <div class="mb-8">
+                                    <h3 class="text-lg font-medium text-gray-900 mb-4">Saved Payment Methods</h3>
+                                    
+                                    <!-- Card 1 -->
+                                    <div class="border border-gray-200 rounded-lg p-4 mb-4">
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center space-x-4">
+                                                <div class="text-2xl">💳</div>
+                                                <div>
+                                                    <div class="font-medium text-gray-900">•••• •••• •••• 4242</div>
+                                                    <div class="text-sm text-gray-500">Expires 12/25</div>
+                                                </div>
+                                            </div>
+                                            <div class="flex items-center space-x-2">
+                                                <button class="text-gray-600 hover:text-indigo-600">Edit</button>
+                                                <button class="text-red-600 hover:text-red-700">Remove</button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Card 2 -->
+                                    <div class="border border-gray-200 rounded-lg p-4">
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center space-x-4">
+                                                <div class="text-2xl">💳</div>
+                                                <div>
+                                                    <div class="font-medium text-gray-900">•••• •••• •••• 8888</div>
+                                                    <div class="text-sm text-gray-500">Expires 09/24</div>
+                                                </div>
+                                            </div>
+                                            <div class="flex items-center space-x-2">
+                                                <button class="text-gray-600 hover:text-indigo-600">Edit</button>
+                                                <button class="text-red-600 hover:text-red-700">Remove</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Add New Card -->
+                                <div>
+                                    <h3 class="text-lg font-medium text-gray-900 mb-4">Add New Payment Method</h3>
+                                    <form>
+                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                            <div>
+                                                <label class="block text-sm font-medium text-gray-700 mb-2">Card Number</label>
+                                                <input type="text" placeholder="1234 5678 9012 3456" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            </div>
+                                            <div>
+                                                <label class="block text-sm font-medium text-gray-700 mb-2">Name on Card</label>
+                                                <input type="text" placeholder="John Doe" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            </div>
+                                        </div>
+                                        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-6">
+                                            <div class="col-span-1">
+                                                <label class="block text-sm font-medium text-gray-700 mb-2">Expiry Month</label>
+                                                <input type="text" placeholder="MM" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            </div>
+                                            <div class="col-span-1">
+                                                <label class="block text-sm font-medium text-gray-700 mb-2">Expiry Year</label>
+                                                <input type="text" placeholder="YY" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            </div>
+                                            <div class="col-span-2">
+                                                <label class="block text-sm font-medium text-gray-700 mb-2">CVV</label>
+                                                <input type="text" placeholder="123" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-2 rounded-lg font-medium hover:from-indigo-700 hover:to-purple-700 transition">
+                                            Add Payment Method
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="notifications" class="tab-content hidden">
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-100 mb-8">
+                            <div class="p-6 border-b border-gray-100">
+                                <h2 class="text-xl font-bold text-gray-900">Notification Settings</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage your notification preferences</p>
+                            </div>
+                            <div class="p-6">
+                                <!-- Email Notifications -->
+                                <div class="mb-8">
+                                    <h3 class="text-lg font-medium text-gray-900 mb-4">Email Notifications</h3>
+                                    <div class="space-y-4">
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <div class="font-medium text-gray-900">Booking Confirmations</div>
+                                                <div class="text-sm text-gray-500">Receive emails about your booking status</div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" checked class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <div class="font-medium text-gray-900">Promotional Offers</div>
+                                                <div class="text-sm text-gray-500">Get updates about special deals and discounts</div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" checked class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <div class="font-medium text-gray-900">Rental Reminders</div>
+                                                <div class="text-sm text-gray-500">Get reminded about upcoming rentals</div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" checked class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Push Notifications -->
+                                <div>
+                                    <h3 class="text-lg font-medium text-gray-900 mb-4">Push Notifications</h3>
+                                    <div class="space-y-4">
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <div class="font-medium text-gray-900">Mobile App Notifications</div>
+                                                <div class="text-sm text-gray-500">Receive notifications on your mobile device</div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" checked class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <div class="font-medium text-gray-900">Browser Notifications</div>
+                                                <div class="text-sm text-gray-500">Get notifications in your web browser</div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="connected" class="tab-content hidden">
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-100 mb-8">
+                            <div class="p-6 border-b border-gray-100">
+                                <h2 class="text-xl font-bold text-gray-900">Connected Accounts</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage your connected social accounts and integrations</p>
+                            </div>
+                            <div class="p-6">
+                                <!-- Social Accounts -->
+                                <div class="space-y-4">
+                                    <!-- Google -->
+                                    <div class="block md:flex items-center justify-between p-4 border border-gray-200 rounded-lg">
+                                        <div class="flex items-center space-x-4">
+                                            <div class="text-2xl">🔵</div>
+                                            <div>
+                                                <div class="font-medium text-gray-900">Google</div>
+                                                <div class="text-sm text-gray-500">Connected as john.doe@gmail.com</div>
+                                            </div>
+                                        </div>
+                                        <button class="text-red-600 hover:text-red-700 font-medium">Disconnect</button>
+                                    </div>
+
+                                    <!-- Facebook -->
+                                    <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg">
+                                        <div class="flex items-center space-x-4">
+                                            <div class="text-2xl">🔵</div>
+                                            <div>
+                                                <div class="font-medium text-gray-900">Facebook</div>
+                                                <div class="text-sm text-gray-500">Not connected</div>
+                                            </div>
+                                        </div>
+                                        <button class="text-indigo-600 hover:text-indigo-700 font-medium">Connect</button>
+                                    </div>
+
+                                    <!-- Apple -->
+                                    <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg">
+                                        <div class="flex items-center space-x-4">
+                                            <div class="text-2xl">⚫</div>
+                                            <div>
+                                                <div class="font-medium text-gray-900">Apple</div>
+                                                <div class="text-sm text-gray-500">Connected as John Doe</div>
+                                            </div>
+                                        </div>
+                                        <button class="text-red-600 hover:text-red-700 font-medium">Disconnect</button>
+                                    </div>
+                                </div>
+
+                                <!-- Third-party Integrations -->
+                                <div class="mt-8">
+                                    <h3 class="text-lg font-medium text-gray-900 mb-4">Third-party Integrations</h3>
+                                    <div class="space-y-4">
+                                        <!-- Calendar -->
+                                        <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg">
+                                            <div class="flex items-center space-x-4">
+                                                <div class="text-2xl">📅</div>
+                                                <div>
+                                                    <div class="font-medium text-gray-900">Calendar Integration</div>
+                                                    <div class="text-sm text-gray-500">Sync your rentals with your calendar</div>
+                                                </div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" checked class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+
+                                        <!-- Maps -->
+                                        <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg">
+                                            <div class="flex items-center space-x-4">
+                                                <div class="text-2xl">🗺️</div>
+                                                <div>
+                                                    <div class="font-medium text-gray-900">Maps Integration</div>
+                                                    <div class="text-sm text-gray-500">Connect with your preferred maps service</div>
+                                                </div>
+                                            </div>
+                                            <label class="relative inline-flex items-center cursor-pointer">
+                                                <input type="checkbox" checked class="sr-only peer">
+                                                <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-indigo-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full flex items-center justify-center">
+                            <span class="text-white text-xl font-bold">M</span>
+                        </div>
+                        <span class="text-xl font-bold">MyCarRental</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Experience luxury and comfort with our premium car rental service.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">Twitter</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">Instagram</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#fleet" class="text-gray-400 hover:text-white transition">Our Fleet</a></li>
+                        <li><a href="#locations" class="text-gray-400 hover:text-white transition">Locations</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Support</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>1234 Luxury Lane</li>
+                        <li>New York, NY 10001</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>support@MyCarRental.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-center text-gray-400">
+                    © 2025 MyCarRental. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+<!-- Mirrored from carrent.aanwebsolutions.com/demo/profile-settings.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 13 Aug 2025 10:02:14 GMT -->
+</html>
